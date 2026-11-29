@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Celeste Laura! 👋
 
-<!--
-**celeste-laura/celeste-laura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm an Electronic Engineering student interested in building software applications and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 My Interests
+- Frontend Development
+- Backend Development
+- REST API Development
+- Software Engineering
+
+### 🛠️ Technologies I'm Learning
+- Python
+- Java
+- HTML & CSS
+- JavaScript
+- FastAPI
+- Git & GitHub
+
+### 🚀 Projects
+- **API Gateway:** Currently developing a Python-based API Gateway using FastAPI.
+
+### 🎯 My Goal
+To grow as a Full-Stack Developer by building practical projects and continuously learning new technologies.
+
+Thanks for visiting my profile! 😊
